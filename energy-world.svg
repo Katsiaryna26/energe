@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 340" role="img" aria-label="Весёлая планета с детьми, солнцем и ветряками">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#71d5ff"/><stop offset="1" stop-color="#d1f7ff"/></linearGradient>
+    <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#85df75"/><stop offset="1" stop-color="#28bd85"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="180%"><feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#146c77" flood-opacity=".2"/></filter>
+  </defs>
+  <rect x="18" y="18" width="524" height="304" rx="46" fill="url(#sky)"/>
+  <circle cx="443" cy="79" r="39" fill="#ffda42"/><path d="M443 22v-12m0 138v-12m57-57h12M374 79h-12m109-40 9-9m-97 97 9-9m79 0 9 9m-97-97 9 9" stroke="#ffcb35" stroke-width="7" stroke-linecap="round"/>
+  <g fill="#fff"><ellipse cx="110" cy="89" rx="42" ry="18"/><circle cx="93" cy="78" r="20"/><circle cx="119" cy="72" r="25"/><circle cx="140" cy="83" r="16"/><ellipse cx="308" cy="117" rx="31" ry="13"/><circle cx="294" cy="109" r="14"/><circle cx="313" cy="103" r="19"/><circle cx="332" cy="113" r="12"/></g>
+  <path d="M18 238Q115 175 217 230t199-1q74-39 126 6v43H18z" fill="#a2ec72"/><path d="M18 269q98-69 208-10t201-3q76-42 115 0v66H18z" fill="url(#hill)"/>
+  <g filter="url(#shadow)"><circle cx="272" cy="214" r="48" fill="#ff8b5e"/><ellipse cx="272" cy="222" rx="37" ry="31" fill="#ffb48a"/><circle cx="254" cy="208" r="5" fill="#253b5c"/><circle cx="289" cy="208" r="5" fill="#253b5c"/><path d="M260 226q12 13 24 0" fill="none" stroke="#a3415f" stroke-width="4" stroke-linecap="round"/><path d="M242 187q9-16 20-5m14 0q12-11 23 5" fill="none" stroke="#753e51" stroke-width="6" stroke-linecap="round"/></g>
+  <g filter="url(#shadow)"><circle cx="172" cy="249" r="27" fill="#a96cff"/><path d="M148 246q24-28 48 0v26h-48z" fill="#ffcf53"/><circle cx="172" cy="246" r="18" fill="#ffc79d"/><circle cx="166" cy="245" r="2.8" fill="#263650"/><circle cx="178" cy="245" r="2.8" fill="#263650"/><path d="M168 253q5 5 9 0" fill="none" stroke="#b04e66" stroke-width="2.5" stroke-linecap="round"/></g>
+  <g filter="url(#shadow)"><circle cx="371" cy="256" r="26" fill="#ffca40"/><path d="M348 251q23-25 46 0v27h-46z" fill="#428bff"/><circle cx="371" cy="250" r="18" fill="#9a6046"/><circle cx="365" cy="249" r="2.8" fill="#263650"/><circle cx="377" cy="249" r="2.8" fill="#263650"/><path d="M367 257q5 5 9 0" fill="none" stroke="#a63d62" stroke-width="2.5" stroke-linecap="round"/></g>
+  <g stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M85 252V152m0 0-26-15m26 15 4-31m-4 31 29-12"/><circle cx="85" cy="152" r="5" fill="#fff"/><path d="M483 253V161m0 0-24-14m24 14 3-28m-3 28 27-12"/><circle cx="483" cy="161" r="5" fill="#fff"/></g>
+  <g fill="#ff6d8c"><path d="m76 122 4 9 10 1-8 7 2 10-8-5-9 5 3-10-8-7 10-1z"/><path d="m411 180 4 9 10 1-8 7 2 10-8-5-9 5 3-10-8-7 10-1z"/></g>
+  <g fill="#fff" opacity=".9"><path d="m217 80 5 12 13 1-10 8 3 13-11-7-11 7 4-13-10-8 13-1z"/><path d="m350 59 3 7 8 1-6 5 2 8-7-4-6 4 2-8-6-5 8-1z"/></g>
+</svg>
